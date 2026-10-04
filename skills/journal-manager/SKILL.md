@@ -5,7 +5,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 
 # Journal Manager
 
-**journal は恒久の置き場がまだ無い読みの待機場所。** 昇格させたら削除する。
+**journal は恒久の置き場がまだ無い読みの待機場所。** 昇格しても残し、棚卸しで `archives/` へ移す。
 
 ## 起動条件
 
@@ -41,17 +41,19 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 **判断**: 状況 → 選択肢 → 判断と理由 → 次の行動
 **事故対応**: 事象 → 根本原因 → 対処 → 再発防止
 
-## 昇格と削除
+## 昇格とアーカイブ
 
-内容が恒久ページ・memory・規則へ移ったら **journal ファイルを削除する**。同じ事実が
-2 箇所にあると、どちらが正本か分からなくなる。
+内容が恒久ページ・memory・規則へ移ったら、journal の冒頭に「昇格済み（日付）→ 昇格先」を
+書き足し、**ファイルは残す**。正本は昇格先で、この一行が正本の向きを示す。判断の流れを
+1 枚で読み返せる価値は昇格後も残るので、昇格のたびに削除を提案しない。
 
 `/journal-review`・`/journal-cleanup` の手順:
 
-1. active な journal を読み、削除 / 統合 / 保留 / 継続 に分類する
+1. active な journal を読み、アーカイブ / 統合 / 保留 / 継続 に分類する
 2. 分類を表で示し、承認を待つ
-3. 承認後に実行する。統合するとき（複数 journal を 1 本にまとめるとき）だけ、元を
-   `archives/` へ移す。それ以外は削除する
+3. 承認後に実行する。アーカイブは `archives/` へ移す。統合は 1 本にまとめ、元を
+   `archives/` へ移す。保留は関連ファイルを `deferred/` に 1 本へまとめ、再開条件を冒頭に
+   書いて、元を `archives/` へ移す。journal は削除しない
 4. 統合時も数値表と出典は落とさない
 
 ## ディレクトリ構成
@@ -59,7 +61,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 ```
 {project}/journal/
 ├── *.md              # 昇格先が未定のもの
-├── archives/         # 統合前の原本
+├── archives/         # 棚卸しで移した journal・統合前の原本
 └── deferred/         # 保留トピック
 ```
 
