@@ -21,9 +21,15 @@
 !/agents/
 !/agents/*.toml
 
-# User-installed skills that should follow the base setup.
+# Skills maintained here. Vendor-distributed skills land in the same directory,
+# so each shared skill is named rather than matched by a wildcard.
 !/skills/
-!/skills/*/
-!/skills/*/**
-/skills/.system/
-/skills/.system/**
+!/skills/code-review/**
+!/skills/context-compactor/**
+!/skills/doc-rules/**
+!/skills/git-commit-assistant/**
+!/skills/journal-manager/**
+!/skills/knowledge-manager/**
+!/skills/refactoring/**
+!/skills/release/**
+!/skills/test-executor/**

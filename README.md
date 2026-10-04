@@ -16,8 +16,6 @@ Codex の複数環境で共有する基本設定を管理するリポジトリ�
   - `refactoring`
   - `release`
   - `test-executor`
-  - `workers-best-practices`
-  - `wrangler`
 - `config.example.toml`: `config.toml` の共有可能なテンプレート
 
 ## 管理対象外
@@ -27,6 +25,7 @@ Codex の複数環境で共有する基本設定を管理するリポジトリ�
 - `sessions/`, `history.jsonl`, `log/`, `logs_*.sqlite*`, `state_*.sqlite*`: 履歴・ログ・状態
 - `cache/`, `models_cache.json`, `.tmp/`: キャッシュ・一時ファイル
 - `skills/.system/`: Codex が配布する system skill
+- `skills/` 直下のベンダー配布 Skill（Cloudflare 系など）: 配布元が更新するため追跡しない
 
 ## 共有 Knowledge
 
