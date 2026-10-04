@@ -14,6 +14,12 @@ Cutting text after it exists rarely works. Every written line looks defensible o
 - Do not restate what the code, types, config files, or `git log` already say.
 - Write what the reader needs, not what you learned while working. A document is not a work log.
 
+## Why change-narrating sentences appear
+
+The writer thinks the sentence is grounds, not history. A rule phrased as a category name ("leave out the reasoning you went through") therefore never fires. What stops it is naming the words — corrected, retracted, formerly, wrong, discovered, previously — and deleting the sentence to see whether the rule still holds.
+
+Underneath is a misaddressed audience, strongest when the person who made the mistake writes the fix: stating a rule and settling accounts for having been wrong are handed to the same sentence.
+
 ## Standards
 
 ### README.md
