@@ -203,8 +203,6 @@ Herdr 操作時の要点:
 - タグにドット(.)は使えない（例: `v0.63.0` はエラー）。バージョン番号は本文中に記載する
 - 参照・追加の手順は `knowledge-manager` / `journal-manager` Skill に従う
 
-## Claude 設定との同期
+## 指示ファイルの生成
 
-`~/.claude/CLAUDE.md` と対になる。ミラー対象セクションは同一文面を保ち、片方を変更したらもう片方も同じターンで更新する。
-
-対象範囲と固有差分の対応表は `~/.claude/docs/codex-sync.md`（正本）。AGENTS.md / CLAUDE.md を編集するときに読む。
+`~/.claude/CLAUDE.md` と `~/.codex/AGENTS.md` は `~/.claude/docs/agent-instructions.src.md` から `~/.claude/scripts/build-agent-instructions.sh` で生成する。直接編集せず、src を編集して生成し直す。手順と固有差分の対応表は `~/.claude/docs/codex-sync.md`。

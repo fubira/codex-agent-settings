@@ -4,7 +4,7 @@ Codex の複数環境で共有する基本設定を管理するリポジトリ�
 
 ## 管理対象
 
-- `AGENTS.md`: 全環境で共有する基本指示
+- `AGENTS.md`: 全環境で共有する基本指示。`~/.claude` リポジトリの `docs/agent-instructions.src.md` から生成するため直接編集しない（手順は同リポジトリの `docs/codex-sync.md`）
 - `rules/default.rules`: 承認済みコマンドの共通ルール
 - `skills/`: Git で追跡するユーザー追加 Skill
   - `code-review`
