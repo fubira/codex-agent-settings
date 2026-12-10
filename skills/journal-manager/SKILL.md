@@ -10,7 +10,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 ## 起動条件
 
 **Create**: 実験・分析・判断で、既存の恒久ページに収まらない読みが出たとき
-**Organize**: `/journal-review`, `/journal-cleanup`、active が 20 を超えたとき
+**Organize**: 見直し・棚卸しを頼まれたとき、active が 20 を超えたとき
 
 ## 置き場所
 
@@ -47,7 +47,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 書き足し、**ファイルは残す**。正本は昇格先で、この一行が正本の向きを示す。判断の流れを
 1 枚で読み返せる価値は昇格後も残るので、昇格のたびに削除を提案しない。
 
-`/journal-review`・`/journal-cleanup` の手順:
+見直し・棚卸しの手順:
 
 1. active な journal を読み、アーカイブ / 統合 / 保留 / 継続 に分類する
 2. 分類を表で示し、承認を待つ
