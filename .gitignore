@@ -24,12 +24,21 @@
 # Skills maintained here. Vendor-distributed skills land in the same directory,
 # so each shared skill is named rather than matched by a wildcard.
 !/skills/
+!/skills/code-review/
 !/skills/code-review/**
+!/skills/context-compactor/
 !/skills/context-compactor/**
+!/skills/doc-rules/
 !/skills/doc-rules/**
+!/skills/git-commit-assistant/
 !/skills/git-commit-assistant/**
+!/skills/journal-manager/
 !/skills/journal-manager/**
+!/skills/knowledge-manager/
 !/skills/knowledge-manager/**
+!/skills/refactoring/
 !/skills/refactoring/**
+!/skills/release/
 !/skills/release/**
+!/skills/test-executor/
 !/skills/test-executor/**
