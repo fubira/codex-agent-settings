@@ -9,11 +9,7 @@ Use this skill to read from or write to the shared cross-agent knowledge base wi
 
 ## Source Of Truth
 
-The shared knowledge base lives at:
-
-`/mnt/c/Users/matsushita/obsidian/notes/RESOURCES/AI_KNOWLEDGE/`
-
-Treat any `~/.claude/knowledge/` copy as a mirror or legacy reference unless the user explicitly says otherwise. Prefer the Obsidian path for both retrieval and updates.
+The shared knowledge base lives at `RESOURCES/AI_KNOWLEDGE/` in the Obsidian vault (vault root is defined in the AGENTS.md "Obsidian" section). Use it for both retrieval and updates.
 
 ## Retrieval
 

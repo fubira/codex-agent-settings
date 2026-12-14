@@ -3,7 +3,7 @@ set -euo pipefail
 
 PROJECT_DIR="${1:-.}"
 CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-KNOWLEDGE_DIR="/mnt/c/Users/matsushita/obsidian/notes/RESOURCES/AI_KNOWLEDGE"
+KNOWLEDGE_DIR="$HOME/obsidian-vault/RESOURCES/AI_KNOWLEDGE"
 
 total_lines=0
 total_chars=0
