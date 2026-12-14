@@ -10,8 +10,8 @@ Manual-use skill for reducing context size while preserving behavior-critical in
 ## Workflow
 
 1. Measure:
-   - Run `scripts/context-audit.sh [project-dir]` from this skill directory.
-   - Identify the largest contributors among AGENTS.md, Codex skills, memory-like files, and referenced knowledge.
+   - Run `scripts/context-audit.sh [project-dir]` from this skill directory. It reports lines and bytes, not characters or tokens; Japanese text takes 3 bytes per character.
+   - Identify the largest contributors among AGENTS.md, Codex skills, memory-like files, and referenced knowledge. Only each skill's description loads every session; a skill body loads when the skill runs, so trimming an unused body does not shrink startup context.
 
 2. Analyze:
    - Redundancy: same rule repeated in AGENTS.md, skills, memory, or knowledge.
@@ -31,6 +31,8 @@ Manual-use skill for reducing context size while preserving behavior-critical in
 
 4. Execute only after user approval:
    - Edit approved files only.
+   - The global AGENTS.md is generated from `~/.claude/docs/agent-instructions.src.md`. Edit that source and run `~/.claude/scripts/build-agent-instructions.sh`; a direct edit is lost on the next build.
+   - Do not edit `memories/`. It is generated state; report findings about it instead.
    - Preserve meaning and user preferences.
    - Show before/after line counts.
    - Suggest a commit when appropriate.
@@ -45,7 +47,7 @@ Manual-use skill for reducing context size while preserving behavior-critical in
 ## Safe To Compact
 
 - Duplicate rules kept in a better source of truth.
-- Completed or obsolete memory entries.
+- Completed or obsolete memory entries (report them; `memories/` itself is not edited).
 - Verbose explanations of standard practices.
 - Generated boilerplate and repeated examples.
 

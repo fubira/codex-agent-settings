@@ -26,15 +26,12 @@ Do not bulk-load every knowledge file. If no relevant entry exists, proceed from
 
 ## Recording
 
-Record knowledge only when it has durable reuse value. Use this filter:
+Record an entry only when both hold:
 
-| Axis | Record When |
-|------|-------------|
-| Reusability | The same issue or pattern is likely to appear across projects or future sessions. |
-| Impact | Forgetting it could cause bugs, wasted time, security risk, or bad architecture. |
-| Learning value | The insight was non-obvious, counterintuitive, or required investigation. |
+- Another project could reuse it.
+- The answer was not obvious from the docs or the code.
 
-Create or update an entry when at least two axes are medium or high.
+Impact or learning value alone does not qualify: a finding tied to one project goes to that project's `AGENTS.md`, memory, or journal.
 
 Before writing:
 
@@ -71,5 +68,5 @@ When adding, renaming, or deleting an entry:
 
 - Put project-specific conventions in project `AGENTS.md`, not global knowledge.
 - Put variable operational state, current strategy parameters, and pending decisions in memory.
-- Put chronological reasoning and experiment logs in Obsidian work journals.
+- Put an experiment or analysis reading that has no permanent home yet in an Obsidian work journal (`journal-manager` skill). Work logs and the reasoning you went through are not recorded anywhere.
 - Keep secrets, credentials, private tokens, and machine-specific paths out of knowledge entries unless the path is an intentional shared location already documented by the user.

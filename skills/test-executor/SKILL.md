@@ -33,7 +33,7 @@ Coverage target defaults to 80% only when the project has no explicit threshold.
 ## Execution Rules
 
 - Run focused tests for narrow changes.
-- Run full test suites for shared behavior, releases, or cross-cutting changes.
+- Run full test suites with coverage for shared behavior, releases, cross-cutting changes, or a coverage check.
 - Run benchmarks only when explicitly requested.
 - If a command fails due to missing dependencies or sandbox/network restrictions, report the blocker and request escalation only when needed to complete the user's task.
 - Do not hide failing tests behind a success summary.
@@ -53,6 +53,6 @@ Include:
 
 - Command run.
 - Pass/fail result.
-- Coverage when collected.
+- Coverage when collected: measured value, target, and whether it falls short (e.g. `72% / target 80% — below`). When coverage was not measured, say so and make no claim that the target is met.
 - Failing tests and root cause.
 - What was not run and residual risk.

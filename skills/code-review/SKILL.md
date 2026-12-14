@@ -29,6 +29,7 @@ Use this skill to review changes as a reviewer, not as an implementer. Prioritiz
 
 5. Re-review fixes:
    - When the diff responds to an earlier finding, state the violated invariant and verify that the fix restores it across all relevant paths.
+   - Ask for the two counts AGENTS.md requires before a fix: other sites holding the same contract (grep), and how many times this target has been fixed (git log). A fix that touches one site while the count is nonzero needs a stated reason.
    - Do not accept passing tests as evidence of a root-cause fix; relaxed, skipped, or rewritten tests also pass.
 
 ## Symptom-Only Fixes

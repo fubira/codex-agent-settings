@@ -20,7 +20,7 @@ Use this skill to create careful commits without accidentally staging sensitive 
    - Never commit local tool state: `.claude.json`, `.mcp.json*`, `settings.json`, `settings.local.json`, IDE state, sessions, logs, caches, SQLite runtime state.
    - Avoid generated artifacts unless the project explicitly tracks them: `node_modules/`, `dist/`, `build/`, `coverage/`, `vendor/`, `*.log`, `*.cache`.
    - Usually safe: source, tests, docs, shared config, workflows, `AGENTS.md`, tracked Codex skills, and Obsidian knowledge entries intentionally edited for the task.
-   - Ask before including large files, executables, new directories with unclear purpose, or unrelated user changes.
+   - Ask before including large files, executables, new directories with unclear purpose, config files whose purpose is unclear (shared or machine-local), or unrelated user changes.
 
 3. Stage narrowly:
    - Stage only files that belong to the requested change.
