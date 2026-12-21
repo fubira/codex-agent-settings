@@ -28,7 +28,6 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 ## 書き方
 
 - 1 ファイル 1 トピック。数値は表で
-- **無いと読み手が判断を誤る情報だけ。** 何を誤るかを一文で言えないものは書かない
 - 否定した命題（自分の誤りの記録）・検討経緯・将来予定は載せない
 
 ### 型
