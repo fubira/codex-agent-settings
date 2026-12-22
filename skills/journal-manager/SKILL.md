@@ -19,7 +19,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 | 内容 | 置き場 |
 |---|---|
 | 会話をまたぐ運用状態・判断待ち | memory |
-| 方法論・規則・その根拠になる実測値 | `journal/` の親ディレクトリの知見ページ |
+| 方法論・ルール・その根拠になる実測値 | `journal/` の親ディレクトリの知見ページ |
 | 数値成績・セグメント分析 | 同上 |
 | 毎回必要なプロジェクト固有の操作ルール | プロジェクトの AGENTS.md |
 | 汎用的な解法 | `AI_KNOWLEDGE/`（`knowledge-manager` skill 経由） |
@@ -39,7 +39,7 @@ description: "Writes and maintains work journals under WORK/ in the Obsidian vau
 
 ## 昇格とアーカイブ
 
-内容が恒久ページ・memory・規則へ移ったら、journal の冒頭に「昇格済み（日付）→ 昇格先」を
+内容が恒久ページ・memory・ルールへ移ったら、journal の冒頭に「昇格済み（日付）→ 昇格先」を
 書き足し、**ファイルは残す**。正本は昇格先で、この一行が正本の向きを示す。判断の流れを
 1 枚で読み返せる価値は昇格後も残るので、昇格のたびに削除を提案しない。
 
