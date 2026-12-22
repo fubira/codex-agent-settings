@@ -1,6 +1,6 @@
 ---
 name: doc-rules
-description: "Apply documentation rules for structure, length, style, how-to writing, and code comments. Use when Codex creates, updates, or reviews README, AGENTS.md, setup or how-to docs, knowledge entries, release notes, user-facing technical prose, and code comments; after implementation leaves docs stale; or when prose needs tightening."
+description: "Apply documentation rules for structure, length, style, and how-to writing. Use when Codex creates, updates, or reviews README, AGENTS.md, setup or how-to docs, knowledge entries, release notes, and user-facing technical prose; after implementation leaves docs stale; or when prose needs tightening."
 ---
 
 # Documentation Rules
@@ -36,12 +36,6 @@ Underneath is a misaddressed audience, strongest when the person who made the mi
 - Put development rules in AGENTS.md and usage instructions in README.
 - Store only rules that are easy to forget and needed every session.
 - Put variable state and chronological reasoning in memory or journals.
-
-### Code comments
-
-- Go public functions and types need comments that begin with the identifier name and explain why.
-- TypeScript public APIs may use JSDoc when types do not explain usage.
-- Describe current behavior only. Keep only actionable TODO or FIXME comments.
 
 ### Knowledge entries
 
