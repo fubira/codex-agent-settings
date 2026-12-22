@@ -54,5 +54,5 @@ Manual-use skill for reducing context size while preserving behavior-critical in
 ## Boundaries
 
 - Do not delete without showing the removal.
-- When unsure, keep the content and mark it as a question.
+- When unsure, propose cutting it: information overload costs more than a lost detail. The Must Preserve list still applies.
 - Do not auto-activate; context growth is normal.

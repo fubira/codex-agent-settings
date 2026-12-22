@@ -36,7 +36,7 @@ Use this skill to create careful commits without accidentally staging sensitive 
 5. Write a Conventional Commit:
    - Subject format: `<type>(<scope>): <subject>`.
    - Keep the subject concise and imperative.
-   - Body explains what changed and why; avoid file-by-file lists.
+   - Body explains why the change is needed; the subject says what changed. Avoid file-by-file lists and unmeasured claims of improvement.
    - Use no emoji.
 
 6. Commit and verify:
